@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kdrt\\source\\repos\\Praktika1_variant7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F7F14B-4B6C-4C29-BD3A-EB729C465B78}|Praktika1_variant7\\Praktika1_variant7.csproj|c:\\users\\kdrt\\source\\repos\\praktika1_variant7\\praktika1_variant7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F7F14B-4B6C-4C29-BD3A-EB729C465B78}|Praktika1_variant7\\Praktika1_variant7.csproj|solutionrelative:praktika1_variant7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kdrt\\source\\repos\\Praktika1_variant7\\Praktika1_variant7\\Program.cs",
+              "RelativeDocumentMoniker": "Praktika1_variant7\\Program.cs",
+              "ToolTip": "C:\\Users\\kdrt\\source\\repos\\Praktika1_variant7\\Praktika1_variant7\\Program.cs",
+              "RelativeToolTip": "Praktika1_variant7\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAIwDwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T22:30:34.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
